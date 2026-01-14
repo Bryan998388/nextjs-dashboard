@@ -1,5 +1,8 @@
 import { GlobeAltIcon } from '@heroicons/react/24/outline';
-import { lusitana } from '@/app/ui/fonts';
+// /app/ui/acme-logo.tsx
+import { lusitana } from '@/app/ui/fonts';  // Importa correctamente la fuente Lusitana
+
+
 
 export default function AcmeLogo() {
   return (
